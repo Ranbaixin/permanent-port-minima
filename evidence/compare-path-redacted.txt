@@ -1,0 +1,3 @@
+con-ron: accepted 1052 declarations, 2 axioms justified by the solution Solution.ndjson (3050 declarations accepted) (--verified)
+con-ron: theorem PortGlobal.classification justified by the solution
+con-ron: theorem PortFour.classification justified by the solution

@@ -1,0 +1,132 @@
+{
+  "type": "local, offline",
+  "lean": "4.37.1",
+  "requested": [
+    "PortGlobal.classification",
+    "PortFour.classification"
+  ],
+  "modules": {
+    "Challenge": {
+      "sha256": "136fafc479580d895fe856e0885b2677ec866a94050c39616e65716d62f93901",
+      "exit": 0,
+      "olean_sha256": "c7c15f67a8b4e24934564e0009a7e86b30883b9790451f24abae9693743524eb",
+      "log_sha256": "9a34d73c148fe00250f7b1df67635c39f50d04976c155777e4fe93eb452060d2"
+    },
+    "PortFamily": {
+      "sha256": "78df25b3767829c522525ea4c2a2a996f1f9d48794d70c8f77ad23a3988d178e",
+      "exit": 0,
+      "olean_sha256": "70ddb21b2dcf8a7a2a4d48a0119a27aebd2c96c82e8b9ad457e183d19527550d",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "PortFive": {
+      "sha256": "5a76d87063a2c56e0353da484080f26fd10b01c33aee381359f6fb8fd2822a9d",
+      "exit": 0,
+      "olean_sha256": "c3fba99771dc14611d7cd3ad4d3a6b3dc1333f0c0a201570613c6f1445d3fad3",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "PortFour": {
+      "sha256": "1d98f2b10ce2c20a69e6c8b4b5c22241dff823ed1640c0340a7927f54a7484d5",
+      "exit": 0,
+      "olean_sha256": "380bf0e62267d7c19595718bfa9ab827a9b019e88c1bed36293c7676c57616c7",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "PortGlobal": {
+      "sha256": "ec1dbad1d3ebfa509386c2228d0969dcd0a98d1f8393e42fa21be3e43148769f",
+      "exit": 0,
+      "olean_sha256": "54a4785b1425965293423173b12d01ef2f55fd28de5bcd0777640fe218a01f1c",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "PortLaplace": {
+      "sha256": "653777108a70d74509c12b005009b57b9008ee923b47aa825f46d61f8d00ee8f",
+      "exit": 0,
+      "olean_sha256": "796e7a055d8ab508e9ac2460e2fd3fe6a5347171d4d83f7688b074a46bcd7236",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "PortParity": {
+      "sha256": "f3175aeea1cef135156d8300c0f8ec732900ad7c624bdccaef8e8b9101af50ce",
+      "exit": 0,
+      "olean_sha256": "36c50888e5261e3b7bef9801133fadf174ac156ff2974310ac7050a853bf0e47",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "PortPeel": {
+      "sha256": "d1257fb6e2dac3f13b29ab2cd3fc33c12fe1053ae53f501ffd43b92a0219fec8",
+      "exit": 0,
+      "olean_sha256": "262239c11ff2a3b0139326831609209f4a49b5965973c08c7a65a11d584c102d",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "PortPermanent": {
+      "sha256": "ecd5a6525b2aa38fc280dbece8f19be1d284ac1110630c41af5b39b73075e849",
+      "exit": 0,
+      "olean_sha256": "9f9995699da20ba9e96c78992cf29b08099aaa5893bcb0f6a47c58bc001067a9",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "PortSeven": {
+      "sha256": "d5a03c01cc47629bf93bd7a972578b0006a2ed12becdec3b363a7db756b7c8da",
+      "exit": 0,
+      "olean_sha256": "5fae5e4ee448ffd8de6afa7785336aff703c1b1029f4156486fb6b0fd0553ecd",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "PortSmall": {
+      "sha256": "448823c35632fcf46a568a54bee4c6e1e2b4798062c17aa4ae66d923bc8a55eb",
+      "exit": 0,
+      "olean_sha256": "01cd5bed56277cf6f41dd1574fbc73a258f5878608b17356865579bb0783ae59",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "PortSupport": {
+      "sha256": "0654d7a8f8ebee207fbb03744307c5f1b14ac83be6da5de227d7138bc791e586",
+      "exit": 0,
+      "olean_sha256": "31441e8e6dfd4c8d2aacd65db5342474b4791cf57d1340829ee79c230107c70e",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Solution": {
+      "sha256": "a766b4b7c52f72c58cafc17991ecdeaf777a2e056f3a8a8f65a147124ff7cd91",
+      "exit": 0,
+      "olean_sha256": "8a34f89b7fdc2b12473597d16439c3764d571437a5dd2706053bc80f00aa6e1a",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "kernels": {
+    "Challenge": {
+      "exit": 0,
+      "exe_sha256": "a626e6fcf946d8135f46f95571ff56922a715f5c61d8efce2f2e43541ab24b29",
+      "out_sha256": "258b8525d6aca642a2d4ca4a58e5846adc769bdc013a64ea6448c10f0e1c23fa",
+      "out_bytes": 2419781,
+      "err_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Solution": {
+      "exit": 0,
+      "exe_sha256": "a626e6fcf946d8135f46f95571ff56922a715f5c61d8efce2f2e43541ab24b29",
+      "out_sha256": "b9ca315d90a0e6e209b6b45daea2600692a05a71fe7f78c1f70f687f2d596bcb",
+      "out_bytes": 16396612,
+      "err_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "conron": {
+      "exit": 0,
+      "exe_sha256": "3a2b67522350d9467ad317be632c4fec0205bd8a99b0b20ae49b737238919bb8",
+      "out_sha256": "e477eefdab20d2e92ca058d8865d39ca5d7b11ce8f1aadaa78ad68aef8653357",
+      "out_bytes": 49,
+      "err_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "leanchecker": {
+      "exit": 0,
+      "exe_sha256": "b3f36e63e548d8c673685ac63af585297ecb6de336cb326ab2300122a48c6253",
+      "out_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead",
+      "out_bytes": 41,
+      "err_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "lakepure": {
+      "exit": 0,
+      "exe_sha256": "9f17e82cc15a9b041196ed12899cee65db0791847a3777fbe1953d1aebaf7c9c",
+      "out_sha256": "6452f2d9985f158ad74dff47fc155bd43ee0ec0d37e77bf3222d985b9ebd305e",
+      "out_bytes": 133,
+      "err_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "compare": {
+      "exit": 0,
+      "exe_sha256": "3a2b67522350d9467ad317be632c4fec0205bd8a99b0b20ae49b737238919bb8",
+      "out_sha256": "b781e02f5b167130e5208f1ed32312f327d12cadf2e490674182109e272c4e6d",
+      "out_bytes": 324,
+      "err_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}
